@@ -31,6 +31,10 @@ I have 9+ years of commercial software development experience, specializing in b
 - **[NomenBridge](https://www.nomenbridge.ru/)** — a B2B SaaS product for supplier catalog normalization, product matching and reuse of confirmed mappings.
 - **Revigil** — a SaaS platform in development for monitoring business-critical e-commerce workflows, storefront reliability and operational health.
 
+## Open-source projects
+
+- **[ExtensionLens](https://github.com/thenostromo/extension-lens)** — an open-source PHP CLI for evidence-backed, offline-first static analysis of Shopware extensions. It maps supported integrations to source evidence, adds deterministic semantic observations, and generates manual QA recommendations. Optional AI interpretation requires explicit authorization. The core is platform-neutral, with Shopware 6 as its first adapter. Find it on [Packagist](https://packagist.org/packages/thenostromo/extension-lens) or see the [v0.2.0 release](https://github.com/thenostromo/extension-lens/releases/tag/v0.2.0).
+
 ## Selected engineering case studies
 
 - [Secure Customer Document Handling in Shopware](https://alexanderbruk.com/en/case-studies/secure-customer-documents/) — protected storage, controlled access and legacy document migration.
